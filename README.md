@@ -48,3 +48,6 @@ Launch on a specific monitor (index starts at 0):
 
 ```bash
 python Drapp.py [monitor_index]
+
+or 
+Drapp.exe [monitor_index]
